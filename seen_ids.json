@@ -139,7 +139,7 @@
   "bc2ddb6d-894c-4842-b40e-0edebf6b046e": "Reserved",
   "6fc83227-4123-4e6c-86b6-e4b92beafde1": "Reserved",
   "dc647c50-5cb2-4bc0-b007-081522a05a54": "Reserved",
-  "8789736f-9c5b-4254-891f-20750e7a5a03": "Available",
+  "8789736f-9c5b-4254-891f-20750e7a5a03": "Reserved",
   "d44de6c8-5ad0-4b08-be06-2840bff76d33": "Reserved",
   "f3f70582-6899-48e8-b333-d5481aa58697": "Unavailable",
   "abdeaa1b-02bb-4fd0-8b26-3572f55590b8": "Unavailable",
@@ -253,5 +253,6 @@
   "4aa94cde-bcf5-4e10-968c-59e8d0f60211": "Unavailable",
   "6364482f-0f78-4117-8e32-32cfed76d869": "Available",
   "a3c17ec9-da09-43c4-b4a9-22511effba02": "Available",
-  "d8f126c8-0072-458b-8ad6-1ce81e553b1e": "Available"
+  "d8f126c8-0072-458b-8ad6-1ce81e553b1e": "Available",
+  "8e756ae1-f382-41e4-b088-e1bec6eec272": "Reserved"
 }
